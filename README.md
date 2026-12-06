@@ -24,8 +24,6 @@ LLMs, RAG pipelines, embeddings, and vector databases.
 - Beginner-friendly Java backend projects
 - Database-driven applications
 
-### ⚡ Fun Fact
-Honestly? Facts. Pinterest + Spotify is an unmatched combo 😌
 
 ---
 # 💻 Tech Stack:
