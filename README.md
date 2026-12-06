@@ -21,7 +21,6 @@ LLMs, RAG pipelines, embeddings, and vector databases.
 
 ### 🤝 Looking to Collaborate On
 - AI-powered tools and RAG applications
-- Beginner-friendly Java backend projects
 - Database-driven applications
 
 
